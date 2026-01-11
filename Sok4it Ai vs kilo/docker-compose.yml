@@ -1,0 +1,117 @@
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: sars-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: sars_shipping
+      POSTGRES_USER: sars_user
+      POSTGRES_PASSWORD: sars_password_2024
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - sars-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sars_user -d sars_shipping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sars-backend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: sars_shipping
+      DB_USER: sars_user
+      DB_PASSWORD: sars_password_2024
+      DB_DIALECT: postgres
+      JWT_SECRET: sars_jwt_secret_key_2024_very_secure
+      JWT_EXPIRES_IN: 7d
+      EMAIL_HOST: smtp.gmail.com
+      EMAIL_PORT: 587
+      EMAIL_USER: contact.sars@gmail.com
+      EMAIL_PASSWORD: ${EMAIL_PASSWORD:-your_app_password}
+      EMAIL_FROM: SARS Shipping <contact.sars@gmail.com>
+      ADMIN_EMAIL: contact.sars@gmail.com
+      FRONTEND_URL: http://localhost:3000
+      PAYPAL_CLIENT_ID: ${PAYPAL_CLIENT_ID:-your_paypal_client_id}
+      PAYPAL_CLIENT_SECRET: ${PAYPAL_CLIENT_SECRET:-your_paypal_secret}
+      PAYPAL_MODE: sandbox
+    ports:
+      - "5000:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - sars-network
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Frontend (Nginx)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: /api
+        VITE_PAYPAL_CLIENT_ID: ${PAYPAL_CLIENT_ID:-your_paypal_client_id}
+        VITE_APP_NAME: SARS
+        VITE_DEFAULT_LANGUAGE: ar
+    container_name: sars-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - sars-network
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:80/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Database Seeder (runs once)
+  seeder:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sars-seeder
+    environment:
+      NODE_ENV: production
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: sars_shipping
+      DB_USER: sars_user
+      DB_PASSWORD: sars_password_2024
+      DB_DIALECT: postgres
+    command: npm run seed
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - sars-network
+    restart: "no"
+
+networks:
+  sars-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local

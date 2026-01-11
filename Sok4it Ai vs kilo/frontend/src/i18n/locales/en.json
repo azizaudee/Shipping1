@@ -1,0 +1,261 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Operation successful",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "confirm": "Confirm",
+    "required": "Required"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "shippingMethods": "Shipping Methods",
+    "cities": "Cities",
+    "requestShipping": "Request Shipping",
+    "contact": "Contact Us",
+    "track": "Track Shipment",
+    "login": "Login",
+    "logout": "Logout",
+    "admin": "Dashboard"
+  },
+  "home": {
+    "hero": {
+      "title": "SARS",
+      "subtitle": "Fast & Secure Shipping Inside Syria",
+      "description": "We provide reliable and fast shipping services from any Syrian city to any other city",
+      "cta": "Request Shipping Now",
+      "trackCta": "Track Your Shipment"
+    },
+    "features": {
+      "title": "Why Choose SARS?",
+      "fast": {
+        "title": "Fast Delivery",
+        "description": "We guarantee your shipment arrives as quickly as possible"
+      },
+      "secure": {
+        "title": "Secure Shipping",
+        "description": "We keep your shipments safe from pickup to delivery"
+      },
+      "coverage": {
+        "title": "Full Coverage",
+        "description": "We reach all Syrian cities"
+      },
+      "support": {
+        "title": "Continuous Support",
+        "description": "Support team available to answer your inquiries"
+      }
+    },
+    "stats": {
+      "cities": "Cities",
+      "deliveries": "Deliveries",
+      "customers": "Customers",
+      "satisfaction": "Customer Satisfaction"
+    },
+    "cta": {
+      "title": "Ready to Ship Your Package?",
+      "description": "Start now and get the best shipping service inside Syria",
+      "button": "Start Shipping"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Your Trusted Shipping Partner Inside Syria",
+    "description": "SARS is a Syrian shipping company specialized in providing shipping and delivery services within Syria. We strive to provide the best shipping experience for our customers through commitment to schedules and maintaining shipment safety.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "Providing reliable and fast shipping services connecting all Syrian cities together"
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the first choice for shipping inside Syria through service excellence and continuous innovation"
+    },
+    "values": {
+      "title": "Our Values",
+      "reliability": "Reliability",
+      "speed": "Speed",
+      "safety": "Safety",
+      "transparency": "Transparency"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer a variety of shipping services to meet your needs",
+    "standard": {
+      "title": "Standard Shipping",
+      "description": "Economical shipping service for non-urgent packages"
+    },
+    "express": {
+      "title": "Express Shipping",
+      "description": "Same-day or next-day fast delivery"
+    },
+    "documents": {
+      "title": "Documents & Papers",
+      "description": "Secure shipping for important documents and papers"
+    },
+    "packages": {
+      "title": "Packages",
+      "description": "Shipping packages of various sizes"
+    }
+  },
+  "shippingMethods": {
+    "title": "Shipping Methods",
+    "subtitle": "Choose the shipping method that suits you",
+    "estimatedDays": "Estimated Delivery Time",
+    "price": "Price",
+    "selectMethod": "Select This Method"
+  },
+  "cities": {
+    "title": "Cities We Serve",
+    "subtitle": "We reach all major Syrian cities",
+    "searchPlaceholder": "Search for a city..."
+  },
+  "shipping": {
+    "title": "New Shipping Request",
+    "subtitle": "Fill out the form below to request your shipment",
+    "form": {
+      "customerInfo": "Customer Information",
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "shippingInfo": "Shipping Information",
+      "pickupCity": "Pickup City",
+      "destinationCity": "Destination City",
+      "pickupAddress": "Pickup Address (Optional)",
+      "destinationAddress": "Destination Address (Optional)",
+      "shippingMethod": "Shipping Method",
+      "description": "Shipment Description",
+      "descriptionPlaceholder": "Describe the shipment contents...",
+      "selectCity": "Select a city",
+      "selectMethod": "Select shipping method",
+      "payment": "Payment Method",
+      "paypal": "Pay with PayPal",
+      "cash": "Cash on Delivery",
+      "submitRequest": "Submit Request"
+    },
+    "success": {
+      "title": "Your request has been submitted successfully!",
+      "trackingNumber": "Tracking Number",
+      "message": "We will contact you soon to confirm the pickup schedule",
+      "trackButton": "Track Your Shipment"
+    }
+  },
+  "track": {
+    "title": "Track Your Shipment",
+    "subtitle": "Enter the tracking number to check your shipment status",
+    "placeholder": "Enter tracking number (e.g., SARS...)",
+    "button": "Track",
+    "notFound": "No shipment found with this number",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "assigned": "Assigned",
+      "picked_up": "Picked Up",
+      "in_transit": "In Transit",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to answer your inquiries",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number (Optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "submit": "Send Message"
+    },
+    "info": {
+      "title": "Contact Information",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "workingHours": "Working Hours"
+    },
+    "success": "Your message has been sent successfully. We will contact you soon."
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "forgotPassword": "Forgot Password?"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "accountDisabled": "Account is disabled"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Welcome",
+      "stats": {
+        "totalRequests": "Total Requests",
+        "pendingRequests": "Pending Requests",
+        "todayRequests": "Today's Requests",
+        "deliveredRequests": "Delivered Requests"
+      }
+    },
+    "requests": {
+      "title": "Shipping Requests",
+      "noRequests": "No requests found",
+      "assignEmployee": "Assign Employee",
+      "updateStatus": "Update Status"
+    },
+    "users": {
+      "title": "Users",
+      "addUser": "Add User",
+      "role": "Role",
+      "admin": "Admin",
+      "employee": "Employee"
+    },
+    "cities": {
+      "title": "Manage Cities",
+      "addCity": "Add City",
+      "nameAr": "Arabic Name",
+      "nameEn": "English Name"
+    },
+    "methods": {
+      "title": "Shipping Methods",
+      "addMethod": "Add Shipping Method"
+    }
+  },
+  "footer": {
+    "description": "SARS Shipping Company - Your trusted shipping partner inside Syria",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "followUs": "Follow Us",
+    "rights": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "invalidPhone": "Invalid phone number",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must not exceed {{max}} characters",
+    "serverError": "Server error occurred. Please try again later",
+    "networkError": "Connection error. Check your internet connection"
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="truckGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16a34a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#15803d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Speed lines -->
+  <g stroke="#16a34a" stroke-width="4" stroke-linecap="round">
+    <line x1="20" y1="70" x2="50" y2="70" opacity="0.6"/>
+    <line x1="15" y1="85" x2="55" y2="85" opacity="0.8"/>
+    <line x1="20" y1="100" x2="50" y2="100" opacity="0.6"/>
+  </g>
+  
+  <!-- Truck body -->
+  <g fill="none" stroke="url(#truckGradient)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cabin -->
+    <path d="M 60 60 L 60 120 L 160 120 L 160 80 L 130 60 L 60 60 Z"/>
+    <!-- Cargo area -->
+    <path d="M 60 60 L 60 120"/>
+    <!-- Window -->
+    <path d="M 130 65 L 155 85"/>
+  </g>
+  
+  <!-- Wheels -->
+  <g fill="none" stroke="url(#truckGradient)" stroke-width="6">
+    <circle cx="85" cy="120" r="18"/>
+    <circle cx="85" cy="120" r="8"/>
+    <circle cx="135" cy="120" r="18"/>
+    <circle cx="135" cy="120" r="8"/>
+  </g>
+  
+  <!-- SARS Text -->
+  <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="32">
+    <tspan fill="#dc2626">S</tspan><tspan fill="#16a34a">A</tspan><tspan fill="#dc2626">R</tspan><tspan fill="#1f2937">S</tspan>
+  </text>
+</svg>
